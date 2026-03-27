@@ -1,0 +1,167 @@
+ *{
+    padding: 0;
+    margin: 0;
+ }
+  body{
+    display: flex;
+  justify-content: center;
+    width: 320px;
+    margin-left: 35%;
+    color: white;
+
+    
+   
+  }
+header{
+    background-color:black;
+    position: fixed;
+    width: 320px;
+    height: 170px;
+    padding-bottom: 20px;
+
+}
+footer{
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    bottom: 1px;
+    background-color: black;
+    width: 320px;
+    height: 100px;
+}
+
+ .Phone{
+ 
+  width: 320px;
+   background-color:black;
+
+
+}
+main img{
+  
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+main{
+  padding-top:170px ;
+    height: 1000px;
+ overflow-y: auto;
+   overflow-x: hidden;
+}  
+.mes{
+    align-items: center;
+    display: flex;
+    gap:5px;
+    margin-bottom: 20px;
+    margin-left: 15px;
+    border-radius: 5px;
+    height: 50px;
+}
+.mes:hover{
+background-color:rgb(234, 231, 231) ;
+transition: rgb(234, 231, 231) 0.2s;
+
+}
+.mes:active{
+    
+}
+.mes p{
+    
+   font-size: 10px;
+   width: 250px;
+ 
+}
+ .mes span{
+    background-color: black;
+    margin-right:10px;
+    width: 250px;
+}
+
+.cadre p{
+    width: 250px;
+overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+   
+    
+}
+i{
+    color: white;
+}
+.first .first1{
+    background-color: black;
+}
+.first .first2{
+    background-color: black;
+}
+.first{
+    display: flex;
+    align-items: center;
+    box-sizing: content-box;
+    gap: 210px;
+    background-color: black;
+}
+.logo{
+    display: flex;
+    gap: 220px;
+    height: 50px;
+    padding-top: 25px;
+    
+}
+ .div1 {
+    
+    
+}
+button{
+    border-radius: 10px;
+    height: 30px;
+    width: 70px;
+}
+.buttons{
+    box-sizing: content-box;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    
+}
+ .alt{
+    top: 30px;
+ }
+ .litles_icones{
+    justify-content: center;
+    height: 50px;
+    border-radius: 50%;
+ }
+ .litle:hover{
+    background-color:rgb(234, 231, 231) ;
+transition: rgb(234, 231, 231) 0.2s;
+
+ }
+
+ .btn{
+    height:
+ }
+
+ input{
+    width: 200px;
+    height: 30px;
+    border-radius: 10px;
+    padding-left: 10px;
+    
+ }
+ .search{
+   justify-content: center;
+   display: flex;
+ align-items: center;
+   padding-bottom: 25px;
+ }
+
+
+
+
